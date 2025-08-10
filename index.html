@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lakshya Kushwah | Frontend Developer</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom animation for fadeIn */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .fadeInUp {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900 transition-colors duration-500 font-sans">
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-white shadow-md z-50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center">
+      <a href="#hero" class="font-bold text-xl hover:text-green-600 transition mb-2 sm:mb-0">Lakshya Kushwah</a>
+      <div class="flex flex-wrap items-center space-x-4 text-sm sm:text-base">
+        <a href="#about" class="hover:text-green-600 transition">About</a>
+        <a href="#skills" class="hover:text-green-600 transition">Skills</a>
+        <a href="#projects" class="hover:text-green-600 transition">Projects</a>
+        <a href="#education" class="hover:text-green-600 transition">Education</a>
+        <a href="#contact" class="hover:text-green-600 transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-28 sm:pt-32">
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 fadeInUp">Lakshya Kushwah</h1>
+    <p class="text-lg sm:text-xl md:text-2xl text-green-600 font-semibold mb-6 fadeInUp" style="animation-delay: 0.2s">
+      Frontend Developer
+    </p>
+    <p class="max-w-xl text-gray-700 fadeInUp" style="animation-delay: 0.4s">
+      Always ready to learn new technologies and build great user experiences with modern frontend tools.
+    </p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-4xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-6 border-b-2 border-green-600 inline-block">About Me</h2>
+    <p class="text-gray-700 leading-relaxed text-base sm:text-lg">
+      Hi! I'm Lakshya Kushwah, a passionate frontend developer with a knack for building beautiful and performant web applications using React, Next.js, Tailwind CSS, and more. I enjoy crafting minimalist and clean designs with smooth user experiences.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-4xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-6 border-b-2 border-green-600 inline-block">Skills</h2>
+    <p class="mb-6 italic text-gray-600">Technologies & tools I work with:</p>
+    <ul class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 text-center text-sm sm:text-base">
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">HTML</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">CSS</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">JavaScript</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">React.js</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">Next.js</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">Node.js</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">Express.js</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">RESTful APIs</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">Git & GitHub</li>
+      <li class="bg-green-100 rounded-md py-2 font-semibold text-green-800 hover:bg-green-200 transition cursor-default">Tailwind CSS</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-5xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-8 border-b-2 border-green-600 inline-block">Projects</h2>
+    
+    <div class="space-y-8">
+      <article class="bg-gray-100 rounded-lg p-6 shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold mb-2 text-green-600">Virtuconnect-yoom</h3>
+        <p class="mb-3 text-gray-700 text-sm sm:text-base">
+          A Zoom-like project using Clerk and GetStream to enable seamless video conferencing.
+        </p>
+        <a href="https://github.com/Lakshya042" target="_blank" rel="noopener" class="text-green-600 hover:underline font-medium text-sm sm:text-base">
+          View on GitHub &rarr;
+        </a>
+      </article>
+      
+      <article class="bg-gray-100 rounded-lg p-6 shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold mb-2 text-green-600">Gymmate</h3>
+        <p class="mb-3 text-gray-700 text-sm sm:text-base">
+          A React.js frontend app to calculate calories, generate workouts, add meals with weekly planner, and meal recommendations.
+        </p>
+        <a href="https://github.com/Lakshya042/Gymmate" target="_blank" rel="noopener" class="text-green-600 hover:underline font-medium text-sm sm:text-base">
+          View on GitHub &rarr;
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="max-w-4xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-6 border-b-2 border-green-600 inline-block">Education</h2>
+    <ul class="list-disc list-inside space-y-2 text-gray-700 text-base sm:text-lg">
+      <li>
+        <strong>Adani University</strong> — B.Tech (7th Semester), CGPA: 8.16
+      </li>
+      <li>
+        Completed various courses and projects focusing on frontend development, React.js, and backend technologies like Node.js and Express.js.
+      </li>
+      <li>
+        Actively involved in learning new technologies and best practices to build clean, performant web applications.
+      </li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-4xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold mb-6 border-b-2 border-green-600 inline-block">Contact</h2>
+    <p class="mb-4 text-gray-700 text-base sm:text-lg">Feel free to reach out to me via email or phone:</p>
+    <ul class="space-y-2 text-sm sm:text-base text-gray-700">
+      <li>
+        <strong>Email:</strong> <a href="mailto:lakshyakushwah.ict22@adaniuni.ac.in" class="text-green-600 hover:underline">lakshyakushwah.ict22@adaniuni.ac.in</a>
+      </li>
+      <li>
+        <strong>Phone:</strong> <a href="tel:+919898149625" class="text-green-600 hover:underline">+91 9898149625</a>
+      </li>
+      <li>
+        <strong>GitHub:</strong> <a href="https://github.com/Lakshya042" target="_blank" rel="noopener" class="text-green-600 hover:underline">github.com/Lakshya042</a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 text-center py-6 mt-12">
+    <p class="text-gray-600 text-sm">&copy; 2025 Lakshya Kushwah. All rights reserved.</p>
+  </footer>
+</body>
+</html>
